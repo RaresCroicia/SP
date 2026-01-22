@@ -1,0 +1,8769 @@
+[
+  {
+    "timestamp": "2026-01-21T15:06:45.024505",
+    "level": "INFO",
+    "message": "MAC addresses discovered",
+    "data": {
+      "target_ip": "10.0.0.2",
+      "target_mac": "00:00:00:00:00:02",
+      "gateway_ip": "10.0.0.1",
+      "gateway_mac": "00:00:00:00:00:03"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:06:45.026667",
+    "level": "ATTACK",
+    "message": "Starting ARP spoofing",
+    "data": {
+      "target": "10.0.0.2",
+      "gateway": "10.0.0.1"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:06:47.158857",
+    "level": "INFO",
+    "message": "iptables rules configured",
+    "data": {
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:06:47.199426",
+    "level": "ATTACK",
+    "message": "SSL strip proxy started",
+    "data": {
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:06:48.163906",
+    "level": "ATTACK",
+    "message": "SSL stripping started (simple proxy)",
+    "data": {
+      "pid": 15845,
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:06:52.990371",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 10
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:07:03.426362",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 20
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:07:13.858384",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 30
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:07:23.816607",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 40
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:07:34.288619",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 50
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:07:44.764620",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 60
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:07:54.731779",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 70
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:08:05.163670",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 80
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:08:15.603691",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 90
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:08:25.529476",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 100
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:08:35.965497",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 110
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:08:46.389494",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 120
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:08:56.272003",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 130
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:09:06.728000",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 140
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:09:17.200006",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 150
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:09:27.071236",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 160
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:09:37.531244",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 170
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:09:47.999232",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 180
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:09:58.471251",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 190
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:10:08.479199",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 200
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:10:18.911242",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 210
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:10:29.359202",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 220
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:10:39.250409",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 230
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:10:49.734422",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 240
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:11:00.186983",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 250
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:11:10.092212",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 260
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:11:20.640215",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 270
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:11:31.084204",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 280
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:11:41.030257",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 290
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:11:51.458210",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 300
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:12:01.926199",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 310
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:12:11.882051",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 320
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:12:34.454183",
+    "level": "INFO",
+    "message": "MAC addresses discovered",
+    "data": {
+      "target_ip": "10.0.0.2",
+      "target_mac": "00:00:00:00:00:02",
+      "gateway_ip": "10.0.0.1",
+      "gateway_mac": "00:00:00:00:00:03"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:12:34.455312",
+    "level": "ATTACK",
+    "message": "Starting ARP spoofing",
+    "data": {
+      "target": "10.0.0.2",
+      "gateway": "10.0.0.1"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:12:35.286513",
+    "level": "INFO",
+    "message": "iptables rules configured",
+    "data": {
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:12:35.320729",
+    "level": "ATTACK",
+    "message": "SSL strip proxy started",
+    "data": {
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:12:36.291545",
+    "level": "ATTACK",
+    "message": "SSL stripping started (simple proxy)",
+    "data": {
+      "pid": 18407,
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:12:42.412517",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 10
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:12:52.904457",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 20
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:12:57.364476",
+    "level": "INFO",
+    "message": "MAC addresses discovered",
+    "data": {
+      "target_ip": "10.0.0.2",
+      "target_mac": "00:00:00:00:00:02",
+      "gateway_ip": "10.0.0.1",
+      "gateway_mac": "00:00:00:00:00:03"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:12:57.368644",
+    "level": "ATTACK",
+    "message": "Starting ARP spoofing",
+    "data": {
+      "target": "10.0.0.2",
+      "gateway": "10.0.0.1"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:12:59.832695",
+    "level": "INFO",
+    "message": "iptables rules configured",
+    "data": {
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:13:00.852658",
+    "level": "INFO",
+    "message": "iptables rules cleaned up"
+  },
+  {
+    "timestamp": "2026-01-21T15:13:03.336443",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 30
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:13:06.037431",
+    "level": "INFO",
+    "message": "ARP spoofing stopped",
+    "data": {
+      "total_packets": 6
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:13:06.038264",
+    "level": "SUCCESS",
+    "message": "Cleanup completed"
+  },
+  {
+    "timestamp": "2026-01-21T15:13:13.290770",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 40
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:22:06.477243",
+    "level": "INFO",
+    "message": "MAC addresses discovered",
+    "data": {
+      "target_ip": "10.0.0.2",
+      "target_mac": "00:00:00:00:00:02",
+      "gateway_ip": "10.0.0.1",
+      "gateway_mac": "00:00:00:00:00:03"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:22:06.479036",
+    "level": "ATTACK",
+    "message": "Starting ARP spoofing",
+    "data": {
+      "target": "10.0.0.2",
+      "gateway": "10.0.0.1"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:22:08.325293",
+    "level": "INFO",
+    "message": "iptables rules configured",
+    "data": {
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:22:08.353730",
+    "level": "ATTACK",
+    "message": "SSL strip proxy started",
+    "data": {
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:22:10.328379",
+    "level": "ATTACK",
+    "message": "SSL stripping started (simple proxy)",
+    "data": {
+      "pid": 22819,
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:22:14.406290",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 10
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:22:24.882485",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 20
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:22:35.334329",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 30
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:22:45.208683",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 40
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:22:55.652731",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 50
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:23:06.092694",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 60
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:23:15.969069",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 70
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:23:26.445095",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 80
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:23:36.901061",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 90
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:23:46.848723",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 100
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:23:57.364855",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 110
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:24:07.828724",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 120
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:24:17.801192",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 130
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:24:28.297245",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 140
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:24:38.801432",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 150
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:24:48.688829",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 160
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:24:59.216919",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 170
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:25:09.732822",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 180
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:25:19.601652",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 190
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:25:30.089666",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 200
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:25:40.581667",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 210
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:25:50.494798",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 220
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:26:00.918741",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 230
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:26:11.394771",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 240
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:26:21.241680",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 250
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:26:31.685672",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 260
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:26:42.225652",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 270
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:26:52.093463",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 280
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:27:02.601800",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 290
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:27:13.073490",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 300
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:27:23.541393",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 310
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:27:33.417155",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 320
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:27:43.897112",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 330
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:27:54.321156",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 340
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:28:04.301879",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 350
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:28:14.777882",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 360
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:28:25.265887",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 370
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:28:35.125198",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 380
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:28:45.577198",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 390
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:28:55.977158",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 400
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:29:05.818469",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 410
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:29:16.294866",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 420
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:29:26.726510",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 430
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:29:36.612328",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 440
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:29:47.064484",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 450
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:29:57.504295",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 460
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:30:07.383242",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 470
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:30:17.871198",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 480
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:30:28.339214",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 490
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:30:38.200491",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 500
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:30:48.628411",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 510
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:30:59.072464",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 520
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:31:08.927047",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 530
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:31:19.371038",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 540
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:31:29.863047",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 550
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:31:39.698738",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 560
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:31:50.118712",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 570
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:32:00.574730",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 580
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:32:10.450005",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 590
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:32:20.877944",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 600
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:32:31.330003",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 610
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:32:41.233879",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 620
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:32:51.734003",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 630
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:33:02.153788",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 640
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:33:11.994327",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 650
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:33:22.462342",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 660
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:33:32.934352",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 670
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:33:43.370385",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 680
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:33:53.248201",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 690
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:34:03.744140",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 700
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:34:14.168157",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 710
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:34:24.023515",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 720
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:34:34.475780",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 730
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:34:44.983551",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 740
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:34:54.852262",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 750
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:35:05.336292",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 760
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:35:33.958613",
+    "level": "INFO",
+    "message": "MAC addresses discovered",
+    "data": {
+      "target_ip": "10.0.0.2",
+      "target_mac": "00:00:00:00:00:02",
+      "gateway_ip": "10.0.0.1",
+      "gateway_mac": "00:00:00:00:00:03"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:35:33.963393",
+    "level": "ATTACK",
+    "message": "Starting ARP spoofing",
+    "data": {
+      "target": "10.0.0.2",
+      "gateway": "10.0.0.1"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:35:36.378480",
+    "level": "INFO",
+    "message": "iptables rules configured",
+    "data": {
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:35:36.409706",
+    "level": "ATTACK",
+    "message": "SSL strip proxy started",
+    "data": {
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:35:38.382005",
+    "level": "ATTACK",
+    "message": "SSL stripping started (simple proxy)",
+    "data": {
+      "pid": 28399,
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:35:42.390565",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 10
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:35:52.367599",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 20
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:36:02.843644",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 30
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:36:13.307679",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 40
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:36:23.164686",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 50
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:36:33.585176",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 60
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:36:44.076730",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 70
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:36:54.014371",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 80
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:37:04.506459",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 90
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:37:14.974349",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 100
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:37:25.454372",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 110
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:37:35.331356",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 120
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:37:45.763555",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 130
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:37:56.207357",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 140
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:38:06.090988",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 150
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:38:16.503051",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 160
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:38:26.947013",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 170
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:38:36.818246",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 180
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:38:47.234218",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 190
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:38:57.658251",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 200
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:39:07.531016",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 210
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:39:18.051045",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 220
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:39:28.475043",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 230
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:39:38.271042",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 240
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:39:48.766986",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 250
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:39:59.190905",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 260
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:40:09.092755",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 270
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:40:19.572779",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 280
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:40:30.004722",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 290
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:40:39.873628",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 300
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:40:50.309558",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 310
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:41:00.781608",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 320
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:41:10.647793",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 330
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:41:21.079819",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 340
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:41:31.523825",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 350
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:41:41.387760",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 360
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:41:51.807722",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 370
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:42:02.223720",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 380
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:42:12.154052",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 390
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:42:22.606031",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 400
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:42:33.106243",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 410
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:42:42.923595",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 420
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:42:53.383603",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 430
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:43:03.819581",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 440
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:43:13.670214",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 450
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:43:24.110217",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 460
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:43:34.594241",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 470
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:43:45.070307",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 480
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:43:54.971875",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 490
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:44:05.423874",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 500
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:44:15.879896",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 510
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:44:25.729449",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 520
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:44:36.197552",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 530
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:44:46.736965",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 540
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:44:56.579458",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 550
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:45:06.975422",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 560
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:45:17.435446",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 570
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:45:27.280281",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 580
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:45:37.684207",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 590
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:45:48.112307",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 600
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:45:58.099049",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 610
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:46:08.499010",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 620
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:46:18.954986",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 630
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:46:28.820239",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 640
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:46:39.276179",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 650
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:46:49.784210",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 660
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:46:59.712557",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 670
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:47:10.176572",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 680
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:47:20.628540",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 690
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:47:30.450176",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 700
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:47:40.934241",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 710
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:47:51.414239",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 720
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:48:01.289778",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 730
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:48:11.817807",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 740
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:48:22.265775",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 750
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:48:32.150555",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 760
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:48:42.638649",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 770
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:48:53.162625",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 780
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:49:03.024010",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 790
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:49:13.544007",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 800
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:49:23.980010",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 810
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:49:33.824348",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 820
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:49:44.268369",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 830
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:49:54.740353",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 840
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:50:05.192353",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 850
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:50:15.055602",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 860
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:50:25.555633",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 870
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:50:36.015651",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 880
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:50:45.878109",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 890
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:50:56.334121",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 900
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:51:06.758028",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 910
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:51:16.638060",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 920
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:51:27.098144",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 930
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:51:37.590109",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 940
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:51:47.451554",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 950
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:51:57.903562",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 960
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:52:08.367566",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 970
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:52:18.219659",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 980
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:52:28.683667",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 990
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:52:39.151679",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:52:49.015300",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1010
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:52:59.439284",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1020
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:53:25.781012",
+    "level": "INFO",
+    "message": "MAC addresses discovered",
+    "data": {
+      "target_ip": "10.0.0.2",
+      "target_mac": "00:00:00:00:00:02",
+      "gateway_ip": "10.0.0.1",
+      "gateway_mac": "00:00:00:00:00:03"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:53:25.784229",
+    "level": "ATTACK",
+    "message": "Starting ARP spoofing",
+    "data": {
+      "target": "10.0.0.2",
+      "gateway": "10.0.0.1"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:53:28.214303",
+    "level": "INFO",
+    "message": "iptables rules configured",
+    "data": {
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:53:28.255640",
+    "level": "ATTACK",
+    "message": "SSL strip proxy started",
+    "data": {
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:53:30.219313",
+    "level": "ATTACK",
+    "message": "SSL stripping started (simple proxy)",
+    "data": {
+      "pid": 35587,
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:53:34.209058",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 10
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:53:44.673054",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 20
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:53:54.497396",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 30
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:54:04.933301",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 40
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:54:15.397287",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 50
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:54:25.295554",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 60
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:54:35.755564",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 70
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:54:46.247639",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 80
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:54:56.140717",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 90
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:55:06.620715",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 100
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:55:17.084730",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 110
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:55:26.931598",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 120
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:55:37.399652",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 130
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:55:47.891629",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 140
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:55:57.885936",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 150
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:56:08.345924",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 160
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:56:18.781942",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 170
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:56:28.603090",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 180
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:56:38.995259",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 190
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:56:49.471085",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 200
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:56:59.360296",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 210
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:57:09.812346",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 220
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:57:20.280357",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 230
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:57:30.101766",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 240
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:57:40.545724",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 250
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:57:50.981740",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 260
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:58:00.813473",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 270
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:58:11.289470",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 280
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:58:21.733485",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 290
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:58:32.157455",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 300
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:58:42.021559",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 310
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:58:52.413520",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 320
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:59:02.857630",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 330
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:59:12.810045",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 340
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:59:23.254413",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 350
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:59:33.749905",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 360
+    }
+  },
+  {
+    "timestamp": "2026-01-21T15:59:35.819641",
+    "level": "INFO",
+    "message": "iptables rules cleaned up"
+  },
+  {
+    "timestamp": "2026-01-21T15:59:35.821655",
+    "level": "SUCCESS",
+    "message": "SSL stripping stopped"
+  },
+  {
+    "timestamp": "2026-01-21T16:00:23.898508",
+    "level": "INFO",
+    "message": "MAC addresses discovered",
+    "data": {
+      "target_ip": "10.0.0.2",
+      "target_mac": "00:00:00:00:00:02",
+      "gateway_ip": "10.0.0.1",
+      "gateway_mac": "00:00:00:00:00:03"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:00:23.904433",
+    "level": "ATTACK",
+    "message": "Starting ARP spoofing",
+    "data": {
+      "target": "10.0.0.2",
+      "gateway": "10.0.0.1"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:00:26.308976",
+    "level": "INFO",
+    "message": "iptables rules configured",
+    "data": {
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:00:26.342237",
+    "level": "ATTACK",
+    "message": "SSL strip proxy started",
+    "data": {
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:00:28.313613",
+    "level": "ATTACK",
+    "message": "SSL stripping started (simple proxy)",
+    "data": {
+      "pid": 38771,
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:00:32.346396",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 10
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:00:42.248494",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 20
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:00:52.777031",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 30
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:01:03.248567",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 40
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:01:13.087552",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 50
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:01:23.551533",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 60
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:01:34.067565",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 70
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:01:43.870483",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 80
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:01:54.342447",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 90
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:02:04.746494",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 100
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:02:14.634472",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 110
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:02:25.086443",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 120
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:02:35.598459",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 130
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:02:45.469067",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 140
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:02:55.909107",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 150
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:03:06.333105",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 160
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:03:16.757021",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 170
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:03:26.630137",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 180
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:03:37.098277",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 190
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:03:47.582190",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 200
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:03:57.463111",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 210
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:04:07.902977",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 220
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:04:18.370992",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 230
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:04:28.224136",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 240
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:04:38.692123",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 250
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:04:49.188215",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 260
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:04:59.087043",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 270
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:05:09.530986",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 280
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:05:19.990990",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 290
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:05:29.883188",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 300
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:05:40.383152",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 310
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:05:50.843197",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 320
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:06:00.695103",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 330
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:06:11.243096",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 340
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:06:21.747236",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 350
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:06:31.616124",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 360
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:06:42.084096",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 370
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:06:52.600145",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 380
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:07:02.497403",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 390
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:07:12.941695",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 400
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:07:23.457404",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 410
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:07:33.308550",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 420
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:07:43.792570",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 430
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:07:54.288641",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 440
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:08:04.147744",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 450
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:08:14.659137",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 460
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:08:25.167094",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 470
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:08:34.987084",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 480
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:08:45.447130",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 490
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:08:55.899122",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 500
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:09:05.698959",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 510
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:09:16.150958",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 520
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:09:26.699075",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 530
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:09:37.178924",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 540
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:09:47.036642",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 550
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:09:57.504685",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 560
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:10:07.976637",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 570
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:10:17.822541",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 580
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:10:28.370557",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 590
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:10:38.834512",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 600
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:10:48.707436",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 610
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:10:59.127329",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 620
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:11:09.595398",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 630
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:11:19.445649",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 640
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:11:32.665670",
+    "level": "INFO",
+    "message": "MAC addresses discovered",
+    "data": {
+      "target_ip": "10.0.0.2",
+      "target_mac": "00:00:00:00:00:02",
+      "gateway_ip": "10.0.0.1",
+      "gateway_mac": "00:00:00:00:00:03"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:11:32.669373",
+    "level": "ATTACK",
+    "message": "Starting ARP spoofing",
+    "data": {
+      "target": "10.0.0.2",
+      "gateway": "10.0.0.1"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:11:34.883601",
+    "level": "INFO",
+    "message": "iptables rules configured",
+    "data": {
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:11:34.917801",
+    "level": "ATTACK",
+    "message": "SSL strip proxy started",
+    "data": {
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:11:36.890115",
+    "level": "ATTACK",
+    "message": "SSL stripping started (simple proxy)",
+    "data": {
+      "pid": 43514,
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:11:41.173765",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 10
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:11:51.022523",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 20
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:12:01.454625",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 30
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:12:36.337782",
+    "level": "INFO",
+    "message": "MAC addresses discovered",
+    "data": {
+      "target_ip": "10.0.0.2",
+      "target_mac": "00:00:00:00:00:02",
+      "gateway_ip": "10.0.0.1",
+      "gateway_mac": "00:00:00:00:00:03"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:12:36.342610",
+    "level": "ATTACK",
+    "message": "Starting ARP spoofing",
+    "data": {
+      "target": "10.0.0.2",
+      "gateway": "10.0.0.1"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:12:38.685291",
+    "level": "INFO",
+    "message": "iptables rules configured",
+    "data": {
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:12:38.723779",
+    "level": "ATTACK",
+    "message": "SSL strip proxy started",
+    "data": {
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:12:40.689028",
+    "level": "ATTACK",
+    "message": "SSL stripping started (simple proxy)",
+    "data": {
+      "pid": 44189,
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:12:44.845081",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 10
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:12:54.661599",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 20
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:12:58.292046",
+    "level": "CAPTURE",
+    "message": "Credentials captured",
+    "data": {
+      "host": "10.0.0.1",
+      "path": "/login",
+      "data": {
+        "username": "admin",
+        "password": "test123"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:13:05.125567",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 30
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:13:15.541640",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 40
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:13:25.375108",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 50
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:13:35.835125",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 60
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:13:46.299346",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 70
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:13:56.191078",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 80
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:14:06.687001",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 90
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:14:17.175004",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 100
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:14:27.067778",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 110
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:14:37.563586",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 120
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:14:48.035625",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 130
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:14:57.941604",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 140
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:15:08.389377",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 150
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:15:18.817343",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 160
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:15:28.751205",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 170
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:15:39.223208",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 180
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:15:49.707204",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 190
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:15:59.653828",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 200
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:16:10.125832",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 210
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:16:20.553821",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 220
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:16:28.648651",
+    "level": "CAPTURE",
+    "message": "Credentials captured",
+    "data": {
+      "host": "10.0.0.1",
+      "path": "/login",
+      "data": {
+        "username": "admin",
+        "password": "test123"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:16:30.385531",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 230
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:16:40.829552",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 240
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:16:51.313599",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 250
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:17:01.228234",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 260
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:17:07.596257",
+    "level": "ERROR",
+    "message": "Error in proxy",
+    "data": {
+      "error": "timed out"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:17:11.752266",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 270
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:17:22.196257",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 280
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:17:32.044708",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 290
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:17:42.500735",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 300
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:17:52.936763",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 310
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:18:03.372689",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 320
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:18:13.277058",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 330
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:18:23.793014",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 340
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:18:34.232969",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 350
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:18:44.109020",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 360
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:18:54.548976",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 370
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:19:05.016990",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 380
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:19:14.869936",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 390
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:19:25.277960",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 400
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:19:35.750111",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 410
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:19:45.623434",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 420
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:19:56.103503",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 430
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:20:06.511457",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 440
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:20:16.358702",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 450
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:20:26.794833",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 460
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:20:37.242651",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 470
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:20:47.110566",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 480
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:20:57.594509",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 490
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:21:08.082495",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 500
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:21:17.978593",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 510
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:21:28.446462",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 520
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:21:38.910488",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 530
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:21:48.793765",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 540
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:21:59.197708",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 550
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:22:09.665728",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 560
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:22:19.574475",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 570
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:22:30.018462",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 580
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:22:40.474609",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 590
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:22:50.358374",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 600
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:23:00.798436",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 610
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:23:11.214346",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 620
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:23:21.059141",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 630
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:23:31.471097",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 640
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:23:41.887121",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 650
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:23:51.794675",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 660
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:24:02.218561",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 670
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:24:12.694443",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 680
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:24:23.126527",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 690
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:24:32.976877",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 700
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:24:43.432790",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 710
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:24:53.836981",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 720
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:25:03.772386",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 730
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:25:14.201971",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 740
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:25:24.644426",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 750
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:25:34.496207",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 760
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:25:44.964083",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 770
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:25:55.432073",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 780
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:26:05.299323",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 790
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:26:15.759367",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 800
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:26:26.199367",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 810
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:26:36.137193",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 820
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:26:46.581201",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 830
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:26:57.101196",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 840
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:27:06.988681",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 850
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:27:17.472694",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 860
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:27:27.956687",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 870
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:27:37.812964",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 880
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:27:48.300981",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 890
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:27:58.804960",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 900
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:28:08.740623",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 910
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:28:19.308772",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 920
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:28:29.816594",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 930
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:28:39.772954",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 940
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:28:50.240984",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 950
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:29:00.728943",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 960
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:29:10.597354",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 970
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:29:20.981338",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 980
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:29:31.441334",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 990
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:29:41.297872",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:29:51.781901",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1010
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:30:02.209915",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1020
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:30:12.084560",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1030
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:30:22.572532",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1040
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:30:33.056592",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1050
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:30:42.860437",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1060
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:30:53.256417",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1070
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:31:03.696496",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1080
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:31:14.176371",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1090
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:31:24.034654",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1100
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:31:34.506595",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1110
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:31:44.942623",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1120
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:31:54.763024",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1130
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:32:05.263004",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1140
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:32:15.719080",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1150
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:32:25.601247",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1160
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:32:36.013214",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1170
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:32:46.589305",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1180
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:32:56.487259",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1190
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:33:07.019208",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1200
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:33:17.571348",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1210
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:33:27.478359",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1220
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:33:37.914336",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1230
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:33:48.374310",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1240
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:33:58.226349",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1250
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:34:08.730270",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1260
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:34:19.222288",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1270
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:34:29.161749",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1280
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:34:39.625813",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1290
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:34:50.169748",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1300
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:35:00.051855",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1310
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:35:10.463899",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1320
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:35:20.923930",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1330
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:35:30.794476",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1340
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:35:41.198417",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1350
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:35:51.638545",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1360
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:36:01.445839",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1370
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:36:11.829906",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1380
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:36:22.245832",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1390
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:36:32.165850",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1400
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:36:42.593858",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1410
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:36:53.133795",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1420
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:37:03.016765",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1430
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:37:13.452736",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1440
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:37:23.872809",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1450
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:37:34.324729",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1460
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:37:44.224450",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1470
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:37:54.656391",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1480
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:38:05.156772",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1490
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:38:15.069560",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1500
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:38:25.489569",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1510
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:38:35.977557",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1520
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:38:45.857118",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1530
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:38:56.348961",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1540
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:39:06.860985",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1550
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:39:16.739440",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1560
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:39:27.227316",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1570
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:39:37.683336",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1580
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:39:47.534407",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1590
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:39:58.106434",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1600
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:40:08.630422",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1610
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:40:18.554300",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1620
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:40:29.042389",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1630
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:40:39.510313",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1640
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:40:49.403300",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1650
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:40:59.903365",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1660
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:41:10.379304",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1670
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:41:20.250965",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1680
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:41:30.751041",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1690
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:41:41.206942",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1700
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:41:51.132592",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1710
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:42:01.648568",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1720
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:42:12.112577",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1730
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:42:22.067656",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1740
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:42:32.575633",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1750
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:42:43.043683",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1760
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:42:52.960868",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1770
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:43:03.452814",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1780
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:43:13.912871",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1790
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:43:23.764289",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1800
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:43:34.220294",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1810
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:43:44.640275",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1820
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:43:54.540344",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1830
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:44:05.044416",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1840
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:44:15.476415",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1850
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:44:25.370171",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1860
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:44:35.842217",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1870
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:44:46.338161",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1880
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:44:56.810215",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1890
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:45:06.646228",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1900
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:45:17.098202",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1910
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:45:27.550232",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1920
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:45:37.428046",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1930
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:45:47.916030",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1940
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:45:58.388079",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1950
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:46:08.302358",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1960
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:46:18.770324",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1970
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:46:29.310318",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1980
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:46:39.137239",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 1990
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:46:49.649265",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:47:00.129249",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2010
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:47:10.027846",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2020
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:47:20.455932",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2030
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:47:30.903941",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2040
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:47:40.730818",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2050
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:47:51.190259",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2060
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:48:01.622222",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2070
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:48:11.532810",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2080
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:48:22.016856",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2090
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:48:32.588867",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2100
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:48:42.510093",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2110
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:48:52.950140",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2120
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:49:03.406184",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2130
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:49:13.319323",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2140
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:49:23.807345",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2150
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:49:34.323326",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2160
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:49:44.192187",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2170
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:49:54.668175",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2180
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:50:05.156173",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2190
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:50:15.115754",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2200
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:50:25.595779",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2210
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:50:36.039748",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2220
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:50:45.886209",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2230
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:50:56.374202",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2240
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:51:06.818201",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2250
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:51:17.258224",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2260
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:51:27.119360",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2270
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:51:37.607353",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2280
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:51:48.043354",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2290
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:51:57.899207",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2300
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:52:08.327171",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2310
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:52:18.755187",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2320
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:52:28.623443",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2330
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:52:39.195454",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2340
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:52:49.743444",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2350
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:52:59.619687",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2360
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:53:10.059682",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2370
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:53:20.495695",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2380
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:53:30.410583",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2390
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:53:40.946596",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2400
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:53:51.414570",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2410
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:54:01.291762",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2420
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:54:11.735733",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2430
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:54:22.199737",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2440
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:54:32.039834",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2450
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:54:42.491857",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2460
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:54:53.019825",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2470
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:55:02.943556",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2480
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:55:13.403582",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2490
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:55:23.835561",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2500
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:55:33.691243",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2510
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:55:44.143284",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2520
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:55:54.631257",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2530
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:56:04.624114",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2540
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:56:15.064069",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2550
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:56:25.528246",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2560
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:56:35.357223",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2570
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:56:45.821258",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2580
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:56:56.301245",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2590
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:57:06.270312",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2600
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:57:16.714345",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2610
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:57:27.182338",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2620
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:57:37.074349",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2630
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:57:47.546378",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2640
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:57:57.990435",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2650
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:58:08.466431",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2660
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:58:18.396901",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2670
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:58:28.840859",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2680
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:58:39.400817",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2690
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:58:49.307475",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2700
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:58:59.767487",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2710
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:59:10.243608",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2720
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:59:20.143254",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2730
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:59:30.659210",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2740
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:59:41.135233",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2750
+    }
+  },
+  {
+    "timestamp": "2026-01-21T16:59:51.054046",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2760
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:00:01.570068",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2770
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:00:12.038032",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2780
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:00:21.949830",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2790
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:00:32.473865",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2800
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:00:42.929843",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2810
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:00:52.787768",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2820
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:01:03.216003",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2830
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:01:13.643920",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2840
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:01:23.495563",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2850
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:01:33.963644",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2860
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:01:44.443626",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2870
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:01:54.356494",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2880
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:02:04.820490",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2890
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:02:15.268514",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2900
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:02:25.142626",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2910
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:02:35.590580",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2920
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:02:46.118538",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2930
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:02:56.067691",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2940
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:03:06.487762",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2950
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:03:16.951649",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2960
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:03:26.844122",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2970
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:03:37.320125",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2980
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:03:47.804235",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 2990
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:03:57.727908",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:04:08.175898",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3010
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:04:18.651961",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3020
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:04:28.514988",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3030
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:04:39.090952",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3040
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:04:49.567048",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3050
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:05:00.074975",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3060
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:05:09.908639",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3070
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:05:20.440810",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3080
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:05:30.916655",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3090
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:05:40.857505",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3100
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:05:51.337598",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3110
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:06:01.813504",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3120
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:06:11.704492",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3130
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:06:22.164732",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3140
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:06:32.616436",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3150
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:06:42.431602",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3160
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:06:52.887650",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3170
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:07:03.379724",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3180
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:07:13.381169",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3190
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:07:23.821154",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3200
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:07:34.309160",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3210
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:07:44.145915",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3220
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:07:54.589968",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3230
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:08:05.013907",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3240
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:08:14.901477",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3250
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:08:25.377626",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3260
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:08:35.865449",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3270
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:08:45.804227",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3280
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:08:56.248278",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3290
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:09:06.672182",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3300
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:09:16.515904",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3310
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:09:27.075817",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3320
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:09:37.531881",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3330
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:09:47.385400",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3340
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:09:57.833350",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3350
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:10:08.309299",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3360
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:10:18.186285",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3370
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:10:28.658304",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3380
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:10:39.174299",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3390
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:10:49.035511",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3400
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:10:59.487535",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3410
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:11:09.927545",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3420
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:11:20.355520",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3430
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:11:30.272282",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3440
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:11:40.848457",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3450
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:11:51.288221",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3460
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:12:01.144759",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3470
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:12:11.696747",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3480
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:12:22.232778",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3490
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:12:32.141762",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3500
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:12:42.625785",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3510
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:12:53.129762",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3520
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:13:02.967324",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3530
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:13:13.395426",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3540
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:13:23.843335",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3550
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:13:33.707261",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3560
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:13:44.215260",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3570
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:13:54.783282",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3580
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:14:04.654998",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3590
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:14:15.090686",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3600
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:14:25.550615",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3610
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:14:35.435783",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3620
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:14:45.891901",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3630
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:14:56.455853",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3640
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:15:06.510322",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3650
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:15:16.970321",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3660
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:15:27.534328",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3670
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:15:37.394069",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3680
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:15:47.910067",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3690
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:15:58.506114",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3700
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:16:08.386898",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3710
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:16:18.798914",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3720
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:16:29.230961",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3730
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:16:39.096414",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3740
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:16:49.544397",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3750
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:16:59.992430",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3760
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:17:09.829575",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3770
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:17:20.325621",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3780
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:17:30.793580",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3790
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:17:40.717650",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3800
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:17:51.217639",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3810
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:18:01.697640",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3820
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:18:11.591504",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3830
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:18:22.051375",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3840
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:18:32.479354",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3850
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:18:42.899352",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3860
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:18:52.756585",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3870
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:19:03.164597",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3880
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:19:13.588584",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3890
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:19:23.465130",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3900
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:19:34.025217",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3910
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:19:44.505192",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3920
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:19:54.380453",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3930
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:20:04.884429",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3940
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:20:15.316374",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3950
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:20:25.162603",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3960
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:20:35.642617",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3970
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:20:46.102650",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3980
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:20:55.941465",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 3990
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:21:06.345491",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:21:16.817477",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4010
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:21:26.734492",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4020
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:21:37.242484",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4030
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:21:47.726507",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4040
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:21:57.571166",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4050
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:22:07.975190",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4060
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:22:18.431189",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4070
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:22:28.270764",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4080
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:22:38.710743",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4090
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:22:49.186739",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4100
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:22:59.046763",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4110
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:23:09.474786",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4120
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:23:19.902799",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4130
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:23:29.759402",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4140
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:23:40.179341",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4150
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:23:50.619453",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4160
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:24:00.539520",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4170
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:24:11.035613",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4180
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:24:21.487476",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4190
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:24:31.368406",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4200
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:24:41.824381",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4210
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:24:52.356399",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4220
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:25:02.900497",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4230
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:25:12.776227",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4240
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:25:23.248237",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4250
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:25:33.716265",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4260
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:25:43.551215",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4270
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:25:53.991137",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4280
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:26:04.487133",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4290
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:26:14.406362",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4300
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:26:24.858372",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4310
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:26:35.342319",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4320
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:26:45.211128",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4330
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:26:55.659116",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4340
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:27:06.175087",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4350
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:27:16.098241",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4360
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:27:26.530096",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4370
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:27:36.954142",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4380
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:27:46.827626",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4390
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:27:57.239560",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4400
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:28:07.691634",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4410
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:28:17.581967",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4420
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:28:28.106057",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4430
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:28:38.626001",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4440
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:28:48.526032",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4450
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:28:58.946145",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4460
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:29:09.402117",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4470
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:29:19.251502",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4480
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:29:29.707588",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4490
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:29:40.183666",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4500
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:29:50.017874",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4510
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:30:00.453866",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4520
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:30:10.881919",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4530
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:30:20.781048",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4540
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:30:31.249060",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4550
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:30:41.865088",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4560
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:30:51.764430",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4570
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:31:02.216475",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4580
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:31:12.668408",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4590
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:31:22.538704",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4600
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:31:32.990660",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4610
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:31:43.419014",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4620
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:31:53.906681",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4630
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:32:03.768528",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4640
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:32:14.232634",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4650
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:32:24.652517",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4660
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:32:34.526955",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4670
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:32:44.959001",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4680
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:32:55.442947",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4690
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:33:05.300281",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4700
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:33:15.772250",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4710
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:33:26.224274",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4720
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:33:36.102112",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4730
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:33:46.534153",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4740
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:33:56.922133",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4750
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:34:06.865282",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4760
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:34:17.289232",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4770
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:34:27.761228",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4780
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:34:37.656423",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4790
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:34:48.092433",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4800
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:34:58.552470",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4810
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:35:08.414294",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4820
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:35:18.922310",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4830
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:35:29.378259",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4840
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:35:39.254636",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4850
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:35:49.718703",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4860
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:36:00.166652",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4870
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:36:10.040396",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4880
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:36:20.516189",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4890
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:36:30.988247",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4900
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:36:40.903686",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4910
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:36:51.483675",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4920
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:37:01.987700",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4930
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:37:11.889330",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4940
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:37:22.389402",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4950
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:37:32.885472",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4960
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:37:42.753803",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4970
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:37:53.309855",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4980
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:38:03.813806",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 4990
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:38:14.277818",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 5000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:38:24.235890",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 5010
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:38:34.755876",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 5020
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:38:45.251859",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 5030
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:38:55.151198",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 5040
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:39:05.539197",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 5050
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:39:15.999191",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 5060
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:39:25.829078",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 5070
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:39:36.264965",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 5080
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:39:46.744971",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 5090
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:39:56.651876",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 5100
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:40:07.147803",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 5110
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:40:17.632116",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 5120
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:40:27.594261",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 5130
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:40:38.082252",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 5140
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:40:48.518222",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 5150
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:40:58.374760",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 5160
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:41:08.806746",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 5170
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:41:19.250719",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 5180
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:41:29.129619",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 5190
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:41:39.561614",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 5200
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:41:56.617194",
+    "level": "INFO",
+    "message": "MAC addresses discovered",
+    "data": {
+      "target_ip": "10.0.0.2",
+      "target_mac": "00:00:00:00:00:02",
+      "gateway_ip": "10.0.0.1",
+      "gateway_mac": "00:00:00:00:00:03"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:41:56.623402",
+    "level": "ATTACK",
+    "message": "Starting ARP spoofing",
+    "data": {
+      "target": "10.0.0.2",
+      "gateway": "10.0.0.1"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:41:58.915138",
+    "level": "INFO",
+    "message": "iptables rules configured",
+    "data": {
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:41:58.953544",
+    "level": "ATTACK",
+    "message": "SSL strip proxy started",
+    "data": {
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:42:00.924289",
+    "level": "ATTACK",
+    "message": "SSL stripping started (simple proxy)",
+    "data": {
+      "pid": 85071,
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:42:05.100826",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 10
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:42:15.556810",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 20
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:42:26.052794",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 30
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:42:35.996198",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 40
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:42:46.524151",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 50
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:42:57.048405",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 60
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:43:07.074877",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 70
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:43:17.518983",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 80
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:43:27.930874",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 90
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:43:37.837992",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 100
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:43:48.318020",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 110
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:43:58.810035",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 120
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:44:08.758916",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 130
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:44:19.246863",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 140
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:44:29.722821",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 150
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:44:39.725469",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 160
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:44:50.249431",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 170
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:45:00.717421",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 180
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:45:10.629997",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 190
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:45:21.118004",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 200
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:45:31.561999",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 210
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:45:41.422046",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 220
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:45:51.846038",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 230
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:46:06.282399",
+    "level": "INFO",
+    "message": "MAC addresses discovered",
+    "data": {
+      "target_ip": "10.0.0.2",
+      "target_mac": "00:00:00:00:00:02",
+      "gateway_ip": "10.0.0.1",
+      "gateway_mac": "00:00:00:00:00:03"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:46:06.292986",
+    "level": "ATTACK",
+    "message": "Starting ARP spoofing",
+    "data": {
+      "target": "10.0.0.2",
+      "gateway": "10.0.0.1"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:46:08.679249",
+    "level": "INFO",
+    "message": "iptables rules configured",
+    "data": {
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:46:08.726131",
+    "level": "ATTACK",
+    "message": "SSL strip proxy started",
+    "data": {
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:46:10.099723",
+    "level": "ATTACK",
+    "message": "SSL stripping started (simple proxy)",
+    "data": {
+      "pid": 86915,
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:46:14.204957",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 10
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:46:24.724272",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 20
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:46:25.484961",
+    "level": "CAPTURE",
+    "message": "Credentials captured",
+    "data": {
+      "host": "10.0.0.1",
+      "path": "/login",
+      "data": {
+        "username": "admin",
+        "password": "test123"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:46:35.176186",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 30
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:46:44.981625",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 40
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:46:53.919759",
+    "level": "CAPTURE",
+    "message": "Credentials captured",
+    "data": {
+      "host": "10.0.0.1",
+      "path": "/login/secure",
+      "data": {
+        "username": "admin",
+        "password": "test123"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:46:55.477604",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 50
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:46:58.546635",
+    "level": "CAPTURE",
+    "message": "Credentials captured",
+    "data": {
+      "host": "10.0.0.1",
+      "path": "/secure",
+      "data": {
+        "username": "admin",
+        "password": "test123"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:47:02.940716",
+    "level": "CAPTURE",
+    "message": "Credentials captured",
+    "data": {
+      "host": "10.0.0.1",
+      "path": "/secure",
+      "data": {
+        "username": "admin",
+        "password": "test123"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:47:05.985585",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 60
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:47:07.416777",
+    "level": "CAPTURE",
+    "message": "Credentials captured",
+    "data": {
+      "host": "10.0.0.1",
+      "path": "/login",
+      "data": {
+        "username": "admin",
+        "password": "test123"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:47:09.591788",
+    "level": "CAPTURE",
+    "message": "Credentials captured",
+    "data": {
+      "host": "10.0.0.1",
+      "path": "/login",
+      "data": {
+        "username": "admin",
+        "password": "test123"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:47:15.854581",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 70
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:47:26.334656",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 80
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:47:36.786570",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 90
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:47:46.652873",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 100
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:47:57.164926",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 110
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:48:07.676874",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 120
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:48:17.637068",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 130
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:48:28.077263",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 140
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:48:38.577055",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 150
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:48:48.472599",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 160
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:48:49.776162",
+    "level": "ERROR",
+    "message": "Error in proxy",
+    "data": {
+      "error": "timed out"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:48:58.912623",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 170
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:49:09.356608",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 180
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:49:19.217573",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 190
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:49:29.709560",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 200
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:49:40.177576",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 210
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:49:50.629603",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 220
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:50:00.601132",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 230
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:50:11.097126",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 240
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:50:21.625062",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 250
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:50:31.524206",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 260
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:50:36.361704",
+    "level": "ERROR",
+    "message": "Error in proxy",
+    "data": {
+      "error": "timed out"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:53:16.797133",
+    "level": "INFO",
+    "message": "MAC addresses discovered",
+    "data": {
+      "target_ip": "10.0.0.2",
+      "target_mac": "00:00:00:00:00:02",
+      "gateway_ip": "10.0.0.1",
+      "gateway_mac": "00:00:00:00:00:03"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:53:16.804509",
+    "level": "ATTACK",
+    "message": "Starting ARP spoofing",
+    "data": {
+      "target": "10.0.0.2",
+      "gateway": "10.0.0.1"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:53:19.064539",
+    "level": "INFO",
+    "message": "iptables rules configured",
+    "data": {
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:53:19.107562",
+    "level": "ATTACK",
+    "message": "SSL strip proxy started",
+    "data": {
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:53:21.074586",
+    "level": "ATTACK",
+    "message": "SSL stripping started (simple proxy)",
+    "data": {
+      "pid": 90611,
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:53:25.273093",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 10
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:53:35.130734",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 20
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:53:45.574729",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 30
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:53:56.038713",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 40
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:54:01.757266",
+    "level": "ERROR",
+    "message": "Error in proxy",
+    "data": {
+      "error": "timed out"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:54:06.036201",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 50
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:54:09.937915",
+    "level": "ERROR",
+    "message": "Error in proxy",
+    "data": {
+      "error": "timed out"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:54:16.508179",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 60
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:54:26.617596",
+    "level": "ERROR",
+    "message": "Error in proxy",
+    "data": {
+      "error": "timed out"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:54:26.952203",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 70
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:54:36.820757",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 80
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:54:47.272729",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 90
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:54:57.740762",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 100
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:55:07.597776",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 110
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:55:18.133668",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 120
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:55:28.565642",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 130
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:55:39.013628",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 140
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:55:48.875114",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 150
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:55:59.331356",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 160
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:56:09.771117",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 170
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:56:19.617415",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 180
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:56:30.109468",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 190
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:56:40.661430",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 200
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:56:50.525569",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 210
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:57:01.001393",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 220
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:57:11.501397",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 230
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:57:21.404007",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 240
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:57:28.432047",
+    "level": "ERROR",
+    "message": "Error in proxy",
+    "data": {
+      "error": "timed out"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:57:31.912020",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 250
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:57:42.375996",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 260
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:57:43.503881",
+    "level": "ERROR",
+    "message": "Error in proxy",
+    "data": {
+      "error": "timed out"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:57:52.267446",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 270
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:58:02.699472",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 280
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:58:13.103524",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 290
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:58:22.976209",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 300
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:58:33.460210",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 310
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:58:43.896237",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 320
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:58:53.791649",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 330
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:59:04.231626",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 340
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:59:14.687656",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 350
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:59:24.591515",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 360
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:59:35.023447",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 370
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:59:45.507424",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 380
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:59:55.346684",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 390
+    }
+  },
+  {
+    "timestamp": "2026-01-21T17:59:57.912019",
+    "level": "ERROR",
+    "message": "Error in proxy",
+    "data": {
+      "error": "timed out"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:00:05.790707",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 400
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:00:27.726829",
+    "level": "INFO",
+    "message": "MAC addresses discovered",
+    "data": {
+      "target_ip": "10.0.0.2",
+      "target_mac": "00:00:00:00:00:02",
+      "gateway_ip": "10.0.0.1",
+      "gateway_mac": "00:00:00:00:00:03"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:00:27.734540",
+    "level": "ATTACK",
+    "message": "Starting ARP spoofing",
+    "data": {
+      "target": "10.0.0.2",
+      "gateway": "10.0.0.1"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:00:30.023868",
+    "level": "INFO",
+    "message": "iptables rules configured",
+    "data": {
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:00:30.065273",
+    "level": "ATTACK",
+    "message": "SSL strip proxy started",
+    "data": {
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:00:32.033506",
+    "level": "ATTACK",
+    "message": "SSL stripping started (simple proxy)",
+    "data": {
+      "pid": 94229,
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:00:36.186735",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 10
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:00:46.642729",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 20
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:00:56.629839",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 30
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:01:07.105769",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 40
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:01:17.593791",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 50
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:01:27.451895",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 60
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:01:37.895934",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 70
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:01:48.359929",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 80
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:01:58.827898",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 90
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:02:08.723844",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 100
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:02:19.143905",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 110
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:02:29.591856",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 120
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:02:32.138296",
+    "level": "ERROR",
+    "message": "Error in proxy",
+    "data": {
+      "error": "[SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:02:39.497897",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 130
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:29:49.313900",
+    "level": "INFO",
+    "message": "MAC addresses discovered",
+    "data": {
+      "target_ip": "10.0.0.2",
+      "target_mac": "00:00:00:00:00:02",
+      "gateway_ip": "10.0.0.1",
+      "gateway_mac": "00:00:00:00:00:03"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:29:49.324131",
+    "level": "ATTACK",
+    "message": "Starting ARP spoofing",
+    "data": {
+      "target": "10.0.0.2",
+      "gateway": "10.0.0.1"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:29:57.813878",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 10
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:30:07.641266",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 20
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:30:10.011779",
+    "level": "INFO",
+    "message": "iptables rules configured",
+    "data": {
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:30:10.051363",
+    "level": "ATTACK",
+    "message": "SSL strip proxy started",
+    "data": {
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:30:12.041732",
+    "level": "ATTACK",
+    "message": "SSL stripping started (simple proxy)",
+    "data": {
+      "pid": 109359,
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:30:18.097276",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 30
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:30:28.521235",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 40
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:30:38.391842",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 50
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:30:48.819962",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 60
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:30:59.320538",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 70
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:31:05.969641",
+    "level": "CAPTURE",
+    "message": "Credentials captured",
+    "data": {
+      "host": "10.0.0.1",
+      "path": "/login",
+      "data": {
+        "username": "john.doe",
+        "password": "Secret123"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:31:09.246859",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 80
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:31:19.734962",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 90
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:35:53.549722",
+    "level": "INFO",
+    "message": "MAC addresses discovered",
+    "data": {
+      "target_ip": "10.0.0.2",
+      "target_mac": "00:00:00:00:00:02",
+      "gateway_ip": "10.0.0.1",
+      "gateway_mac": "00:00:00:00:00:03"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:35:53.558091",
+    "level": "ATTACK",
+    "message": "Starting ARP spoofing",
+    "data": {
+      "target": "10.0.0.2",
+      "gateway": "10.0.0.1"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:36:01.981582",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 10
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:36:12.453714",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 20
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:36:22.378969",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 30
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:36:32.863006",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 40
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:36:43.411237",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 50
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:36:53.272187",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 60
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:36:56.993087",
+    "level": "INFO",
+    "message": "iptables rules configured",
+    "data": {
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:36:57.039810",
+    "level": "ATTACK",
+    "message": "SSL strip proxy started",
+    "data": {
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:36:59.012855",
+    "level": "ATTACK",
+    "message": "SSL stripping started (simple proxy)",
+    "data": {
+      "pid": 112720,
+      "port": 10000
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:37:03.720190",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 70
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:37:14.144204",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 80
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:37:24.026984",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 90
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:37:33.636977",
+    "level": "CAPTURE",
+    "message": "Credentials captured",
+    "data": {
+      "host": "10.0.0.1",
+      "path": "/login",
+      "data": {
+        "username": "john.doe@company.com",
+        "password": "SuperSecret123!"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:37:34.450978",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 100
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:37:44.874997",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 110
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:37:48.091191",
+    "level": "ERROR",
+    "message": "Error in proxy",
+    "data": {
+      "error": "timed out"
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:37:54.728391",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 120
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:38:05.156377",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 130
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:38:15.604406",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 140
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:38:25.486918",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 150
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:38:35.890985",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 160
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:38:46.350986",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 170
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:38:56.251384",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 180
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:39:06.747323",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 190
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:39:17.271297",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 200
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:39:27.739386",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 210
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:39:37.760609",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 220
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:39:48.276558",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 230
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:39:58.784525",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 240
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:40:08.640041",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 250
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:40:19.064019",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 260
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:40:29.495965",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 270
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:40:39.401388",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 280
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:40:49.861395",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 290
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:41:00.301363",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 300
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:41:10.232934",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 310
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:41:20.692934",
+    "level": "ATTACK",
+    "message": "ARP packets sent",
+    "data": {
+      "count": 320
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:41:33.530061",
+    "level": "INFO",
+    "message": "ARP spoofing stopped",
+    "data": {
+      "total_packets": 328
+    }
+  },
+  {
+    "timestamp": "2026-01-21T13:41:33.535808",
+    "level": "SUCCESS",
+    "message": "Cleanup completed"
+  },
+  {
+    "timestamp": "2026-01-21T13:41:34.676972",
+    "level": "INFO",
+    "message": "iptables rules cleaned up"
+  },
+  {
+    "timestamp": "2026-01-21T13:41:34.683521",
+    "level": "SUCCESS",
+    "message": "SSL stripping stopped"
+  }
+]

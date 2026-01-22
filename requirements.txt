@@ -1,0 +1,17 @@
+# Core networking libraries
+scapy>=2.5.0
+
+# Web framework for HTTPS server
+Flask>=2.3.0
+
+# SSL/TLS support
+pyOpenSSL>=23.0.0
+
+# Network packet manipulation (if needed)
+netifaces>=0.11.0
+
+# Colored terminal output
+colorama>=0.4.6
+
+# Additional utilities
+requests>=2.31.0
